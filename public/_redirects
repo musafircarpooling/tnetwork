@@ -1,0 +1,14 @@
+# Netlify redirect rules for SPA
+# All routes should redirect to index.html for client-side routing
+
+# API proxy (if needed in future)
+# /api/*  https://api.example.com/:splat  200
+
+# Service worker should not redirect
+/sw.js    /sw.js   200
+
+# Manifest should not redirect
+/manifest.json    /manifest.json   200
+
+# All other routes to index.html
+/*    /index.html   200
